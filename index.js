@@ -37,7 +37,7 @@ li.addEventListener('dblclick',()=>{
 
   input.addEventListener('blur', ()=>{
     let newText = input.value;
-    input.firstChild.replaceWith(newText);
+    input.replaceWith(newText);
   })
 
 })
